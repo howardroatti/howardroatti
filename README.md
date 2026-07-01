@@ -1,6 +1,6 @@
 <h1 align="center">Oi 👋, eu sou o Howard Roatti</h1>
-<h3 align="center">Especialista em IA &amp; Cientista de Dados · Tech Lead · Professor (Mestre em Inteligência Artificial) 🇧🇷</h3>
-<p align="center"><em>Transformo dados e modelos de linguagem em produtos reais — e ensino a próxima geração a fazer o mesmo.</em></p>
+<h3 align="center">Especialista em IA &amp; Cientista de Dados · Tech Lead 🇧🇷</h3>
+<p align="center"><em>Transformo dados e modelos de linguagem em produtos reais — e contribuo com a comunidade open source.</em></p>
 
 <p align="center">
   🇧🇷 <strong>Português</strong> &nbsp;·&nbsp; <a href="README.en.md">🇺🇸 English</a>
@@ -19,15 +19,15 @@
 
 - 🤖 **Especialista em IA** com foco em **LLMs, agentes inteligentes e chatbots**, além de **Machine Learning, NLP e Ciência de Dados** clássicos — da pesquisa à produção.
 - 📈 **Tech Lead / Cientista de Dados Sênior** entregando ML para **previsão de demanda, *pricing* dinâmico, otimização de supply-chain, crédito &amp; fraude e detecção de anomalias**, com **MLOps** ponta a ponta.
-- 🎓 **Mestre em Inteligência Artificial (UFES)** e **professor universitário** — orientei **100+ projetos** de alunos e contribuí para **20+ publicações** acadêmicas.
-- 🧑‍💼 **Fundador &amp; CEO** da **Mentor Tecnologia e Educação**, aproximando academia e indústria por meio de ensino e consultoria.
+- 🧑‍💼 **Fundador &amp; CEO** da **Mentor Tecnologia e Educação**, aproximando academia e indústria.
 - 💬 Fale comigo sobre **LLMs &amp; agentes, NLP, MLOps, previsão/pricing e arquitetura Delphi/Python**.
+- 📄 Trajetória completa (experiência e formação) no **[LinkedIn](https://www.linkedin.com/in/howardroatti)**.
 
 ---
 
 ### 🌟 Open source &amp; comunidade
 
-Acredito em **devolver para a comunidade** o que aprendi ao longo de 15+ anos entre indústria e academia:
+Acredito em **devolver para a comunidade** o que aprendi entre indústria e academia:
 
 - 🧩 **[ReportsHowie](https://github.com/howardroatti/ReportsHowie)** — meu principal projeto open source: um **gerador de relatórios *banded* gratuito para Delphi (VCL)**, uma **alternativa livre (LGPL-3.0)** ao FastReport / QuickReport / Rave. Designer visual, exportação para **PDF · HTML · DOCX · XLSX** e envio por e-mail — tudo em **Pascal puro, zero dependências externas**. Tem ainda um roadmap **AI-native** (servidor **MCP** + CLI para que LLMs criem e validem relatórios). 📘 [Manual online](https://howardroatti.github.io/ReportsHowie/)
 - 👨‍🏫 **Educação aberta** — repositórios didáticos de **Python, Ciência de Dados e NLP** ([Python](https://github.com/howardroatti/Python), [Python_Data_Science](https://github.com/howardroatti/Python_Data_Science), [Machine_Learning](https://github.com/howardroatti/Machine_Learning)) usados por alunos e curiosos.
@@ -85,53 +85,10 @@ Acredito em **devolver para a comunidade** o que aprendi ao longo de 15+ anos en
 
 ---
 
-### 💼 Experiência
-
-- 🧠 **Technical Leader — Cientista de Dados (Expert)** · **Cognitivo AI** *(set/2025 – atual)*
-  PoCs de alto impacto: um **sistema generalista de previsão de demanda** (ingere lojas/CDs, catálogo, estoque e histórico de vendas → ponto de ressuprimento, estoque de segurança e recomendação de compra) e um **chatbot inteligente para varejo farmacêutico** (agente com múltiplas ferramentas, recomendação por sintomas e *guardrails* anti-alucinação, do carrinho ao fechamento da venda).
-- 🏛️ **Technical Leader (bolsista)** · **CEIA — Centro de Excelência em IA** *(jul/2025 – atual)*.
-- 🧑‍💼 **Fundador &amp; CEO** · **Mentor Tecnologia e Educação** *(abr/2021 – atual)* — consultoria e educação em IA/Dados.
-- 🛒 **americanas s.a.** *(ago/2021 – jun/2025)* — progressão **Cientista de Dados Sr. → Especialista → Coordenador de Data Science**:
-  - **Pricing dinâmico** com testes A/B e automação de estratégia; **previsão de demanda** e otimização de estoque; **alocação de metas de venda**; **mix de produtos** e supply-chain; **MLOps** (deploy contínuo, monitoramento, Docker/CI-CD).
-  - 📊 **~20% de melhoria no WMAPE** · ⏱️ modelo de demanda de **4h → 1,5h** · automação da geração/modulação de grade de produtos.
-- 🚗 **Cientista de Dados** · **Autoglass** *(nov/2019 – jul/2021)* — crédito &amp; fraude no setor financeiro (Python, Spark, Airflow, Oracle Data Integrator): **+~30% de acurácia na análise de crédito** e **−40% no tempo de detecção de fraude**.
-- 🎓 **ELFUTEC** *(2021–2022)* — instrutor de **Data Science do zero ao avançado** (fundamentos de Python → introdução a Deep Learning).
-- 🌐 **Cisco / InLea** *(2020–2021)* — **tradução técnica** (EN→PT) de CCNAv3, IT Essentials, CyberOps, CyberSec e Python Essentials.
-- 👨‍🏫 **Professor** · **FAESA** *(2017 – atual)* — Programação, IA, Ciência de Dados e Eng. de Software; **100+ projetos orientados**, **20+ publicações**, **50+ soluções** criadas por alunos.
-
-<details>
-<summary>🕓 Início de carreira — desenvolvimento de software (2011–2019)</summary>
-
-- **Programador Sênior** *(2017–2019)* — aplicações web e desktop com **C#, AngularJS, Delphi e JavaScript**; code review e padrões de qualidade.
-- **Analyst Developer** · **Vortex Soluções e Sistemas** *(2012–2017)* — **migração de ERP desktop → web**, manutenção de **WMS** e componentes Java sob medida (Delphi, Java, Oracle). Projetos: *Nacional Auto Peças* (ERP web), *Terça* (WMS), *Mineradora Jundu*, *Casa do Adubo*, *Vortex Commerce* (ERP) e *Cultivar* (sistema de controle florestal).
-
-</details>
-
----
-
-### 🎓 Formação &amp; pesquisa
-
-- 🎓 **Mestrado em Inteligência Artificial** — Universidade Federal do Espírito Santo (**UFES**)
-- 📜 **Especialização em Engenharia de Software** — Universidade Federal de Goiás (**UFG** / CEIA-AKCIT)
-- 🧑‍🏫 **Especialização em Docência no Ensino Superior** — FAESA
-- 🎓 **Bacharelado em Ciência da Computação** — FAESA
-- 🏅 **DeepLearning.AI — NLP Specialization** (Classification &amp; Vector Spaces · Attention Models · Sequence Models)
-
-<details>
-<summary>📄 Publicações selecionadas</summary>
-
-- *Recommending Groups to Users based Both on Their Textual and Image Posts*
-- *Using the Cluster-Based Tree Structure of k-Nearest Neighbor to Reduce the Effort Required to Classify Unlabeled Large Datasets*
-- *Analysis and Classification of Programming Exercises by Graph Clustering for Recognition of Model Solutions*
-
-</details>
-
----
-
 ### 📫 Vamos conversar
 
 - 💼 **LinkedIn:** [in/howardroatti](https://www.linkedin.com/in/howardroatti)
 - 📧 **howardcruzroatti@gmail.com**
-- 📍 Vila Velha, Espírito Santo, Brasil · 🗣️ Português · Inglês · Espanhol
+- 📍 Vila Velha, Espírito Santo, Brasil
 
 <sub>⭐ Se algum dos meus projetos te ajudar, uma estrela é muito bem-vinda — e PRs são bem-vindos, principalmente no <a href="https://github.com/howardroatti/ReportsHowie">ReportsHowie</a>.</sub>
